@@ -78,7 +78,7 @@ jobs:
 
           # Make sure the subdirectories exist. MKCOL returns 405 when the
           # collection is already there, which is fine.
-          for dir in css js images; do
+          for dir in css js js/three images images/textures; do
             "${CURL[@]}" -o /dev/null -w '' -X MKCOL "$BASE/$dir/" || true
           done
 
