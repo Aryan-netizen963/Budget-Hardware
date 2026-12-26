@@ -3,63 +3,39 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Budget Hardware — Building supplies in Maseru since 2011</title>
-<meta name="description" content="Cement, block, timber, roofing, electrical, plumbing, paint and power tools under one roof on Motsoene Road, Maseru. Watch a house get built from our shelves, then count the materials for your own.">
-<meta name="theme-color" content="#eef2f6">
-<meta property="og:title" content="Budget Hardware — From the first line to the last light">
-<meta property="og:description" content="Everything a house is made of, under one roof in Maseru since 2011.">
+<title>Budget Hardware | Building supplies in Maseru since 2011</title>
+<meta name="description" content="Cement, block, timber, roofing, electrical, plumbing, paint and power tools under one roof on Motsoene Road, Maseru. Seven departments of building materials, open Monday to Saturday.">
+<meta name="theme-color" content="#16233f">
+<meta property="og:title" content="Budget Hardware | Whatever the job, it’s here">
+<meta property="og:description" content="Building supplies on Motsoene Road in Maseru since 2011.">
 <meta property="og:type" content="website">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23081625'/%3E%3Ctext x='16' y='22.5' text-anchor='middle' font-family='Georgia,serif' font-style='italic' font-size='19' fill='%235cb7ff'%3EB%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://api.fontshare.com" crossorigin>
-<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&display=swap" rel="stylesheet">
 <link href="https://api.fontshare.com/v2/css?f[]=satoshi@300,400,500,700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/site.css?v=41">
-<script type="importmap">
-{ "imports": {
-  "three": "https://cdn.jsdelivr.net/npm/three@0.169.0/build/three.module.js",
-  "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.169.0/examples/jsm/",
-  "./js/three/story.js": "./js/three/story.js?v=41",
-  "./js/three/house.js": "./js/three/house.js?v=41",
-  "./js/three/textures.js": "./js/three/textures.js?v=41",
-  "./js/three/planner.js": "./js/three/planner.js?v=41",
-  "./js/three/range.js": "./js/three/range.js?v=41"
-} }
-</script>
+<link rel="stylesheet" href="css/site.css?v=89">
 <script>document.documentElement.classList.add('js');</script>
 </head>
-<body>
+<body class="is-night">
 
-<a class="skip" href="#plan">Skip to the materials calculator</a>
-
-<div class="loader" id="loader" aria-hidden="true">
-  <p class="logo loader-logo">Budget <em>Hardware</em></p>
-  <div class="loader-bar"><i id="loaderBar"></i></div>
-</div>
+<a class="skip" href="#range">Skip to the products</a>
 
 <header class="nav" id="nav">
   <a class="logo" href="#top" aria-label="Budget Hardware, back to top">Budget <em>Hardware</em></a>
   <nav class="nav-links" aria-label="Primary">
-    <a href="#build">The build</a>
-    <a href="#plan">Calculator</a>
-    <a href="#range">Range</a>
+    <a href="#range">Products</a>
     <a href="#services">Services</a>
+    <a href="#about">Since 2011</a>
     <a href="#visit">Visit</a>
   </nav>
-  <a class="btn btn-primary btn-sm nav-cta" href="https://wa.me/26622320101?text=Hi%20Budget%20Hardware%2C%20" target="_blank" rel="noopener">
-    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.05 21.8a9.8 9.8 0 0 1-4.99-1.37l-.36-.21-3.71.97.99-3.62-.23-.37A9.8 9.8 0 1 1 12.05 21.8Zm5.42-7.42c-.3-.15-1.75-.86-2.02-.96-.27-.1-.47-.15-.67.15-.2.3-.77.96-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.25-.46-2.38-1.47-.88-.78-1.48-1.75-1.65-2.05-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.6-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49 1.9.82 2.6.88 3.56.74.57-.09 1.75-.72 2-1.41.25-.69.25-1.28.17-1.41-.07-.13-.27-.2-.57-.35Z"/></svg>
-    <span>WhatsApp</span>
-  </a>
   <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="drawer"><span class="sr">Menu</span><i></i><i></i></button>
 </header>
 
 <div class="drawer" id="drawer" hidden>
   <nav aria-label="Menu">
-    <a href="#build">The build</a>
-    <a href="#plan">Calculator</a>
-    <a href="#range">Range</a>
+    <a href="#range">Products</a>
     <a href="#services">Services</a>
     <a href="#about">Since 2011</a>
     <a href="#visit">Visit</a>
@@ -73,147 +49,98 @@
 
 <main id="top">
 
-  <!-- The build: one sticky 3D stage, a house assembled stage by stage -->
-  <section class="story" id="build" aria-label="A house, built stage by stage from our shelves">
-    <div class="stage" id="stage">
-      <canvas class="stage-canvas" id="storyCanvas" aria-hidden="true"></canvas>
-      <div class="stage-scrim" aria-hidden="true"></div>
-      <div class="labels" id="labels" aria-hidden="true"></div>
-
-      <div class="panel hero" data-sheet="0">
-        <h1 class="hero-title">From the first line <em>to the last light.</em></h1>
-        <p class="hero-lede">Everything a house is made of, under one roof on Motsoene Road in Maseru since 2011. Scroll, and we'll build one.</p>
-        <div class="actions">
-          <button class="btn btn-primary" type="button" data-goto="1">Start the build</button>
-          <a class="btn-quiet" href="#plan">Count materials for your house</a>
-        </div>
-      </div>
-
-      <article class="panel sheet" data-sheet="1">
-        <h2 class="sheet-title">Foundations <em>first.</em></h2>
-        <p class="sheet-body">Trench, rebar, concrete. Strip footings under every wall, then an 85&nbsp;mm surface bed over the lot.</p>
-        <p class="supply">On our shelves: cement, 19&nbsp;mm stone, river sand, Y12 rebar, mesh and DPM.</p>
-      </article>
-
-      <article class="panel sheet" data-sheet="2">
-        <h2 class="sheet-title">Course <em>by course.</em></h2>
-        <p class="sheet-body">This house takes <strong data-stat="blocks">1&nbsp;953</strong> blocks, every one placed by hand, with a lintel over each opening.</p>
-        <p class="supply">On our shelves: sandstone and cement block, maxi brick, brickforce, lintels, grinders and mixers.</p>
-      </article>
-
-      <article class="panel sheet" data-sheet="3">
-        <h2 class="sheet-title">Up goes <em>the roof.</em></h2>
-        <p class="sheet-body"><strong data-stat="trusses">12</strong> timber trusses about a metre apart, battens across, then IBR sheeting screwed down and capped at the ridge.</p>
-        <p class="supply">On our shelves: treated timber, IBR sheeting, roof screws, ridge capping and harnesses.</p>
-      </article>
-
-      <article class="panel sheet" data-sheet="4">
-        <h2 class="sheet-title">Inside <em>the walls.</em></h2>
-        <p class="sheet-body">Conduit to every light and plug, pipe for hot and cold, and the geyser that heats it all.</p>
-        <p class="supply">On our shelves: cable and conduit, DB boards, copper and PVC fittings, geysers.</p>
-      </article>
-
-      <article class="panel sheet" data-sheet="5">
-        <h2 class="sheet-title">Plaster, paint, <em>glass.</em></h2>
-        <p class="sheet-body">We tint paint in store to any colour, and stock the frames, glass, doors and ironmongery that close a house up.</p>
-        <p class="supply">On our shelves: paint and tinting, plaster, windows and doors, locks and hinges.</p>
-      </article>
-
-      <article class="panel sheet sheet-final" data-sheet="6">
-        <h2 class="sheet-title">Lights <em>on.</em></h2>
-        <p class="sheet-body">Every part of this house is on our shelves. Now count yours: set a size and a roof, and we'll list what goes into it.</p>
-        <div class="actions">
-          <a class="btn btn-primary" href="#plan">Open the calculator</a>
-          <a class="btn-quiet" href="#visit">Find the store</a>
-        </div>
-      </article>
-
-      <div class="stage-progress" aria-hidden="true"><i id="stageBar"></i></div>
+  <!-- One working day on a building site, as a silent 18 second loop. The still is
+       the film's own first frame, so the page is complete before the video arrives. -->
+  <section class="hero" id="hero" aria-labelledby="heroTitle">
+    <div class="film" aria-hidden="true">
+      <picture><source media="(max-aspect-ratio: 4/5)" srcset="images/scene/dawn-tall.webp"><img id="filmStill" src="images/scene/dawn-wide.webp" width="1920" height="1080" alt="" fetchpriority="high"></picture>
+      <video id="film" muted loop playsinline preload="none" tabindex="-1"></video>
     </div>
-  </section>
-
-  <!-- Calculator -->
-  <section class="plan" id="plan" aria-labelledby="planTitle">
-    <div class="wrap">
-      <header class="sec-head sec-head-split">
-        <h2 class="sec-title" id="planTitle">Your house, <em>counted.</em></h2>
-        <p class="sec-lede">Set the size, storeys and roof. The model rebuilds itself and counts every block, truss and sheet in it, then works out the cement, sand and stone at standard mix rates. Send the list to our counter when it looks right.</p>
-      </header>
-
-      <div class="plan-grid">
-        <div class="plan-view">
-          <canvas id="planCanvas" aria-label="3D model of the house you are planning" role="img"></canvas>
-          <p class="plan-dims" id="planDims">12.4 × 8.4 m, single storey</p>
-          <p class="plan-hint">Drag to turn</p>
-        </div>
-
-        <form class="plan-controls" id="planForm" autocomplete="off">
-          <div class="ctl">
-            <label for="pWidth">Width <output id="oWidth" for="pWidth">12.4 m</output></label>
-            <input type="range" id="pWidth" name="width" min="8" max="16" step="0.4" value="12.4">
-          </div>
-          <div class="ctl">
-            <label for="pDepth">Depth <output id="oDepth" for="pDepth">8.4 m</output></label>
-            <input type="range" id="pDepth" name="depth" min="6" max="12" step="0.4" value="8.4">
-          </div>
-          <fieldset class="ctl">
-            <legend>Storeys</legend>
-            <div class="seg">
-              <label><input type="radio" name="storeys" value="1" checked><span>Single</span></label>
-              <label><input type="radio" name="storeys" value="2"><span>Double</span></label>
-            </div>
-          </fieldset>
-          <fieldset class="ctl">
-            <legend>Roof</legend>
-            <div class="seg">
-              <label><input type="radio" name="roof" value="gable" checked><span>Pitched</span></label>
-              <label><input type="radio" name="roof" value="mono"><span>Mono-pitch</span></label>
-              <label><input type="radio" name="roof" value="flat"><span>Flat</span></label>
-            </div>
-          </fieldset>
-          <fieldset class="ctl">
-            <legend>Walls</legend>
-            <div class="seg">
-              <label><input type="radio" name="walls" value="paint" checked><span>Plastered</span></label>
-              <label><input type="radio" name="walls" value="face"><span>Face sandstone</span></label>
-            </div>
-          </fieldset>
-          <label class="toggle"><input type="checkbox" name="stoep" checked><span></span>Covered stoep</label>
-        </form>
-
-        <div class="plan-list">
-          <div class="est">
-            <div class="est-head">
-              <h3>Materials</h3>
-              <p id="estArea">104 m² floor area</p>
-            </div>
-            <div id="estimate"></div>
-          </div>
-          <a class="btn btn-primary btn-wide" id="planSend" href="https://wa.me/26622320101" target="_blank" rel="noopener">Send this list on WhatsApp</a>
-          <p class="fine">Counted from the model with 25 MPa concrete at 7 bags per m³, class II mortar at one bag to 200 L of sand, 15 mm plaster at one bag to 150 L, and the waste allowance noted on each line. Bring your drawings in and the counter will check it against your plans.</p>
-        </div>
+    <!-- The words stand in the picture, behind the builder: the stencil hides them where he and the timber are. -->
+    <div class="behind" id="behind">
+      <h1 class="roof" id="heroTitle"><span class="roof-lead">Whatever the job,</span> <span class="ln"><em>it’s here</em></span></h1>
+    </div>
+    <div class="hero-note">
+      <div class="actions">
+        <a class="btn btn-primary" href="#range" data-magnet><span>See the products</span></a>
+        <a class="btn-quiet" href="#visit">Find the store</a>
       </div>
     </div>
   </section>
 
-  <!-- Range -->
+  <!-- Products -->
   <section class="range" id="range" aria-labelledby="rangeTitle">
     <div class="wrap">
       <header class="sec-head">
-        <h2 class="sec-title" id="rangeTitle">Six departments. <em>Twelve thousand things.</em></h2>
+        <h2 class="sec-title" id="rangeTitle">Everything a house is made of.</h2>
       </header>
       <div class="range-grid">
-        <ul class="range-list">
-          <li><button type="button" class="ri" data-obj="tools" aria-pressed="true"><span class="ri-name">Power tools</span><span class="ri-count">340+</span><span class="ri-desc">Drills, grinders, saws and mixers, sold by staff who've used them on site.</span></button></li>
-          <li><button type="button" class="ri" data-obj="build" aria-pressed="false"><span class="ri-name">Building materials</span><span class="ri-count">580+</span><span class="ri-desc">Cement, block, sandstone, steel, insulation and cladding, by the bag or the truckload.</span></button></li>
-          <li><button type="button" class="ri" data-obj="elec" aria-pressed="false"><span class="ri-name">Electrical</span><span class="ri-count">210+</span><span class="ri-desc">Cable, conduit, DB boards and lighting, all to current regulations.</span></button></li>
-          <li><button type="button" class="ri" data-obj="plumb" aria-pressed="false"><span class="ri-name">Plumbing</span><span class="ri-count">195+</span><span class="ri-desc">Pipe, fittings, valves, pumps and geysers, for new systems and quick repairs.</span></button></li>
-          <li><button type="button" class="ri" data-obj="paint" aria-pressed="false"><span class="ri-name">Paints and finishes</span><span class="ri-count">280+</span><span class="ri-desc">Interior and exterior paint, primers and sealers, tinted in store to any colour.</span></button></li>
-          <li><button type="button" class="ri" data-obj="safety" aria-pressed="false"><span class="ri-name">Safety</span><span class="ri-count">150+</span><span class="ri-desc">Hard hats, harnesses, gloves, boots and hi-vis, priced for whole crews.</span></button></li>
+        <ul class="range-list" id="rangeList">
+          <li class="ri is-open" data-dept="building">
+            <h3><button type="button" class="ri-btn" aria-expanded="true" aria-controls="r-building"><span>Building materials</span><i aria-hidden="true"></i></button></h3>
+            <div class="ri-body" id="r-building"><div class="ri-in">
+              <img class="ri-photo" src="images/products/building-560.webp" width="560" height="700" alt="" loading="lazy">
+              <p>Cement, block, brick, sand, stone and steel, by the bag or the truckload.</p>
+              <ul><li>Cement</li><li>River sand</li><li>19 mm stone</li><li>Cement block</li><li>Maxi brick</li><li>Sandstone block</li><li>Rebar</li><li>Reinforcing mesh</li><li>Brickforce</li><li>Lintels</li><li>Damp-proof membrane</li><li>Plaster</li><li>Windows</li><li>Doors</li><li>Locks and hinges</li></ul>
+              <a class="btn-quiet" href="https://wa.me/26622320101?text=Hi%20Budget%20Hardware%2C%20I%20have%20a%20question%20about%20building%20materials%3A%20" target="_blank" rel="noopener">Ask about building materials</a>
+            </div></div>
+          </li>
+          <li class="ri" data-dept="roofing">
+            <h3><button type="button" class="ri-btn" aria-expanded="false" aria-controls="r-roofing"><span>Roofing and timber</span><i aria-hidden="true"></i></button></h3>
+            <div class="ri-body" id="r-roofing" data-shut><div class="ri-in">
+              <img class="ri-photo" src="images/products/roofing-560.webp" width="560" height="700" alt="" loading="lazy">
+              <p>Sheeting, capping, screws and treated timber for the whole roof.</p>
+              <ul><li>IBR sheeting</li><li>Ridge capping</li><li>Roof screws</li><li>Treated timber</li><li>Insulation</li></ul>
+              <a class="btn-quiet" href="https://wa.me/26622320101?text=Hi%20Budget%20Hardware%2C%20I%20have%20a%20question%20about%20roofing%20and%20timber%3A%20" target="_blank" rel="noopener">Ask about roofing and timber</a>
+            </div></div>
+          </li>
+          <li class="ri" data-dept="electrical">
+            <h3><button type="button" class="ri-btn" aria-expanded="false" aria-controls="r-electrical"><span>Electrical</span><i aria-hidden="true"></i></button></h3>
+            <div class="ri-body" id="r-electrical" data-shut><div class="ri-in">
+              <img class="ri-photo" src="images/products/electrical-560.webp" width="560" height="700" alt="" loading="lazy">
+              <p>Cable, conduit, boards and lighting.</p>
+              <ul><li>Cable</li><li>Conduit</li><li>DB boards</li><li>Lighting</li></ul>
+              <a class="btn-quiet" href="https://wa.me/26622320101?text=Hi%20Budget%20Hardware%2C%20I%20have%20a%20question%20about%20electrical%3A%20" target="_blank" rel="noopener">Ask about electrical</a>
+            </div></div>
+          </li>
+          <li class="ri" data-dept="plumbing">
+            <h3><button type="button" class="ri-btn" aria-expanded="false" aria-controls="r-plumbing"><span>Plumbing</span><i aria-hidden="true"></i></button></h3>
+            <div class="ri-body" id="r-plumbing" data-shut><div class="ri-in">
+              <img class="ri-photo" src="images/products/plumbing-560.webp" width="560" height="700" alt="" loading="lazy">
+              <p>Pipe, fittings, valves, pumps and geysers, for new systems and quick repairs.</p>
+              <ul><li>PVC pipe and fittings</li><li>Copper pipe</li><li>Valves</li><li>Pumps</li><li>Geysers</li></ul>
+              <a class="btn-quiet" href="https://wa.me/26622320101?text=Hi%20Budget%20Hardware%2C%20I%20have%20a%20question%20about%20plumbing%3A%20" target="_blank" rel="noopener">Ask about plumbing</a>
+            </div></div>
+          </li>
+          <li class="ri" data-dept="paint">
+            <h3><button type="button" class="ri-btn" aria-expanded="false" aria-controls="r-paint"><span>Paint and finishes</span><i aria-hidden="true"></i></button></h3>
+            <div class="ri-body" id="r-paint" data-shut><div class="ri-in">
+              <img class="ri-photo" src="images/products/paint-560.webp" width="560" height="700" alt="" loading="lazy">
+              <p>Interior and exterior paint, tinted in store to any colour.</p>
+              <ul><li>Interior paint</li><li>Exterior paint</li><li>Primers and sealers</li><li>Varnish</li></ul>
+              <a class="btn-quiet" href="https://wa.me/26622320101?text=Hi%20Budget%20Hardware%2C%20I%20have%20a%20question%20about%20paint%20and%20finishes%3A%20" target="_blank" rel="noopener">Ask about paint and finishes</a>
+            </div></div>
+          </li>
+          <li class="ri" data-dept="tools">
+            <h3><button type="button" class="ri-btn" aria-expanded="false" aria-controls="r-tools"><span>Power tools</span><i aria-hidden="true"></i></button></h3>
+            <div class="ri-body" id="r-tools" data-shut><div class="ri-in">
+              <img class="ri-photo" src="images/products/tools-560.webp" width="560" height="700" alt="" loading="lazy">
+              <p>Drills, grinders, saws and mixers.</p>
+              <ul><li>Drills</li><li>Grinders</li><li>Circular saws</li><li>Concrete mixers</li></ul>
+              <a class="btn-quiet" href="https://wa.me/26622320101?text=Hi%20Budget%20Hardware%2C%20I%20have%20a%20question%20about%20power%20tools%3A%20" target="_blank" rel="noopener">Ask about power tools</a>
+            </div></div>
+          </li>
+          <li class="ri" data-dept="safety">
+            <h3><button type="button" class="ri-btn" aria-expanded="false" aria-controls="r-safety"><span>Safety</span><i aria-hidden="true"></i></button></h3>
+            <div class="ri-body" id="r-safety" data-shut><div class="ri-in">
+              <img class="ri-photo" src="images/products/safety-560.webp" width="560" height="700" alt="" loading="lazy">
+              <p>Hard hats, harnesses, gloves, boots and hi-vis for the whole crew.</p>
+              <ul><li>Hard hats</li><li>Harnesses</li><li>Gloves</li><li>Safety boots</li><li>Hi-vis vests</li><li>Eye protection</li></ul>
+              <a class="btn-quiet" href="https://wa.me/26622320101?text=Hi%20Budget%20Hardware%2C%20I%20have%20a%20question%20about%20safety%3A%20" target="_blank" rel="noopener">Ask about safety</a>
+            </div></div>
+          </li>
         </ul>
-        <div class="range-view" aria-hidden="true">
-          <canvas id="rangeCanvas"></canvas>
-        </div>
+        <div class="range-view" id="rangeView" aria-hidden="true"><img src="images/products/building-1000.webp" width="1000" height="1250" alt="" loading="lazy"></div>
       </div>
     </div>
   </section>
@@ -222,7 +149,7 @@
   <section class="services" id="services" aria-labelledby="svcTitle">
     <div class="wrap">
       <header class="sec-head">
-        <h2 class="sec-title" id="svcTitle">How we work <em>with builders.</em></h2>
+        <h2 class="sec-title" id="svcTitle">How we work with builders.</h2>
       </header>
       <dl class="svc">
         <div class="svc-row reveal"><dt><span class="svc-fig">24 h</span><span class="svc-name">Bulk quotes</span></dt>
@@ -230,28 +157,10 @@
         <div class="svc-row reveal"><dt><span class="svc-fig">48 h</span><span class="svc-name">Sourcing</span></dt>
           <dd>Not on our shelves? Our sourcing team works with more than 200 manufacturers and distributors, and comes back within two days.</dd></div>
         <div class="svc-row reveal"><dt><span class="svc-fig">Next day</span><span class="svc-name">Delivery</span></dt>
-          <dd>Scheduled or next-day delivery across the region, GPS-tracked from our yard to your site. Our crew handles the heavy loads.</dd></div>
+          <dd>Scheduled or next-day delivery across the region, GPS-tracked all the way. Our crew handles the heavy loads.</dd></div>
         <div class="svc-row reveal"><dt><span class="svc-fig">1 : 1</span><span class="svc-name">Project consultation</span></dt>
           <dd>Bring your drawings or a site survey. We work out the quantities with you, so you don't over-order or run short.</dd></div>
-        <div class="svc-row reveal"><dt><span class="svc-fig">Trade</span><span class="svc-name">Contractor accounts</span></dt>
-          <dd>Priority stock, one invoice, one contact, and extended payment terms for verified businesses.</dd></div>
       </dl>
-    </div>
-  </section>
-
-  <!-- Since 2011 -->
-  <section class="since" id="about" aria-labelledby="sinceTitle">
-    <div class="wrap since-grid">
-      <p class="since-year" aria-hidden="true">2011</p>
-      <div class="since-body">
-        <h2 class="sec-title" id="sinceTitle">Fifteen years of <em>building the builders.</em></h2>
-        <p class="sec-lede">Budget Hardware opened in Maseru in 2011 on one idea: a builder putting up one house deserves the same materials and advice as a firm putting up fifty. Our counter staff are tradespeople, and they'll tell you what they'd use themselves.</p>
-        <ul class="figures">
-          <li><b data-count="12000">12 000</b><span>products in stock</span></li>
-          <li><b data-count="8000">8 000</b><span>trade accounts</span></li>
-          <li><b data-count="6">6</b><span>stores in Maseru</span></li>
-        </ul>
-      </div>
     </div>
   </section>
 
@@ -259,7 +168,7 @@
   <section class="brands" id="brands" aria-labelledby="brandsTitle">
     <div class="wrap">
       <header class="sec-head">
-        <h2 class="sec-title" id="brandsTitle">The names <em>on the job site.</em></h2>
+        <h2 class="sec-title" id="brandsTitle">The names on the job site.</h2>
       </header>
     </div>
     <div class="marquee" aria-hidden="true">
@@ -275,11 +184,32 @@
     <p class="wrap brands-note">We're an authorised dealer for Bosch, Makita, Milwaukee, DeWalt, Stanley, Hilti, AfriSam, Sika, Knauf, Schneider, Legrand, Osram, Grohe, Geberit, Roca, 3M, Henkel and Valspar. Every product is genuine, carries the manufacturer's warranty, and is backed by staff who know it.</p>
   </section>
 
+  <!-- Since 2011 -->
+  <section class="since" id="about" aria-labelledby="sinceTitle">
+    <div class="since-scene" id="sinceScene" aria-hidden="true">
+      <div class="since-in">
+        <img src="images/scene/sky-dusk.webp" width="2390" height="822" alt="" loading="lazy">
+        <p class="since-year" id="sinceYear">2011</p>
+        <img class="since-land" src="images/scene/land-dusk.webp" width="2390" height="280" alt="" loading="lazy">
+      </div>
+    </div>
+    <div class="wrap">
+      <div class="since-body">
+        <h2 class="sec-title" id="sinceTitle">Fifteen years of building the builders.</h2>
+        <p class="sec-lede">Budget Hardware opened in Maseru in 2011 on one idea: a builder putting up one house deserves the same materials and advice as a firm putting up fifty. Our counter staff are tradespeople, and they'll tell you what they'd use themselves.</p>
+      </div>
+    </div>
+  </section>
+
   <!-- Visit -->
   <section class="visit" id="visit" aria-labelledby="visitTitle">
+    <div class="visit-scene" id="visitScene" aria-hidden="true">
+      <picture><source media="(max-aspect-ratio: 4/5)" srcset="images/scene/night-tall.webp"><img src="images/scene/night-wide.webp" width="1920" height="1080" alt="" loading="lazy"></picture>
+      <picture class="lit"><source media="(max-aspect-ratio: 4/5)" srcset="images/scene/lamps-tall.webp"><img src="images/scene/lamps-wide.webp" width="1920" height="1080" alt="" loading="lazy"></picture>
+    </div>
     <div class="wrap">
-      <header class="sec-head">
-        <h2 class="sec-title" id="visitTitle">Come to <em>the counter.</em></h2>
+      <header class="visit-head">
+        <h2 class="hero-title" id="visitTitle">Come to the counter.</h2>
       </header>
       <div class="visit-grid">
         <div class="visit-col">
@@ -289,11 +219,11 @@
         </div>
         <div class="visit-col">
           <h3>Hours</h3>
-          <p class="status" id="openStatus"><i></i><span>Monday to Saturday, 08:00–17:00</span></p>
+          <p class="status" id="openStatus"><i></i><span>Monday to Saturday, 08:00 to 17:00</span></p>
           <dl class="hours">
-            <div><dt>Monday to Saturday</dt><dd>08:00–17:00</dd></div>
+            <div><dt>Monday to Saturday</dt><dd>08:00 to 17:00</dd></div>
             <div><dt>Sunday</dt><dd>Closed</dd></div>
-            <div><dt>Public holidays</dt><dd>10:00–16:00</dd></div>
+            <div><dt>Public holidays</dt><dd>Closed</dd></div>
           </dl>
         </div>
         <div class="visit-col">
@@ -319,6 +249,6 @@
   <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.05 21.8a9.8 9.8 0 0 1-4.99-1.37l-.36-.21-3.71.97.99-3.62-.23-.37A9.8 9.8 0 1 1 12.05 21.8Zm5.42-7.42c-.3-.15-1.75-.86-2.02-.96-.27-.1-.47-.15-.67.15-.2.3-.77.96-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.25-.46-2.38-1.47-.88-.78-1.48-1.75-1.65-2.05-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.6-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49 1.9.82 2.6.88 3.56.74.57-.09 1.75-.72 2-1.41.25-.69.25-1.28.17-1.41-.07-.13-.27-.2-.57-.35Z"/></svg>
 </a>
 
-<script type="module" src="js/site.js?v=41"></script>
+<script type="module" src="js/site.js?v=86"></script>
 </body>
 </html>
