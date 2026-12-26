@@ -1,3 +1,9 @@
+// A browser can hold on to an older copy of the page. If this script meets one, fetch the page afresh, once.
+if (!document.querySelector('#film')) {
+  if (!sessionStorage.getItem('refetched')) { sessionStorage.setItem('refetched', '1'); location.reload(); }
+  throw new Error('Older copy of the page: reloading');
+}
+
 const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const $ = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => [...r.querySelectorAll(s)];

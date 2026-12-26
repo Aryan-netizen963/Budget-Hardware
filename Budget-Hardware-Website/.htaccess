@@ -18,6 +18,8 @@ RewriteRule ^contact\.html$    /#visit    [R=301,L,NE]
 # Let browsers cache images and static assets instead of refetching them.
 <IfModule mod_expires.c>
   ExpiresActive On
+  # The page itself is checked every visit, so an update shows at once.
+  ExpiresByType text/html  "access plus 0 seconds"
   ExpiresByType image/jpeg "access plus 1 month"
   ExpiresByType image/png  "access plus 1 month"
   ExpiresByType image/webp "access plus 1 month"
